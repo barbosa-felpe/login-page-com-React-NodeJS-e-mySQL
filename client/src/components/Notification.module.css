@@ -1,0 +1,23 @@
+.notification{
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #c7c7c7;
+    animation: slideIn 0.3s ease-out;
+}
+
+.error{
+    border-color: #d40000;
+    background-color: #ffbdbd;
+    color: #4d0000;
+}
+
+@keyframes slideIn {
+  from {
+    
+    opacity: 0;
+  }
+  to {
+    
+    opacity: 1;
+  }
+}

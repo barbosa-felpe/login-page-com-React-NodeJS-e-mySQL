@@ -1,0 +1,20 @@
+.remember_me{
+    display: flex;
+    justify-content: center;
+}
+
+.remember_me input{
+    width: 20px;
+    accent-color: #ff4500;
+}
+
+.remember_me p{
+    font-family: Arial;
+    color: #ff4500;
+}
+
+.remember_me span{
+    
+    font-family: Arial;
+    font-weight: bold;
+}

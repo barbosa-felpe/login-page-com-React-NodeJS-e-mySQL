@@ -1,0 +1,14 @@
+.direito_res{
+    color: white;
+    font-family: Arial;
+    margin-top: auto;
+    font-size: 13pt;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.direito_res span{
+    font-family: Arial;
+    font-weight: bold;
+}

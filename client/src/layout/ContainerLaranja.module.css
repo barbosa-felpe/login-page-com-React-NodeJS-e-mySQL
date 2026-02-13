@@ -1,0 +1,30 @@
+:root{
+    --laranja: #ff4500;
+}
+
+body{
+    display: flex;
+}
+
+.logo{
+    position: relative;
+    width: 200px;
+   
+}
+
+.orange_container{
+    width: 55%;
+    background-color: #ff4500;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 30px;
+    
+    box-sizing: border-box;
+}
+
+
+
+
